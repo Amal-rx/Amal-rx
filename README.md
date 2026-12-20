@@ -3,8 +3,8 @@
 AI & Robotics Engineering student at **Al-Nahrain University** (Baghdad, Iraq). I build machine-learning and computer-vision systems, and I'm working toward a research career in physics and AI, focused on solving worldwide problems.
 
 ### Highlights
-- **1st place — NASA Space Apps Challenge Iraq 2026**, advancing to global judging
-- **1st place in Iraq — Hack4Dev 2026** (IAU Office of Astronomy for Development), advancing to the global round
+- **1st place / NASA Space Apps Challenge Iraq 2026**, advancing to global judging
+- **1st place in Iraq / Hack4Dev 2026** (IAU Office of Astronomy for Development), advancing to the global round
 - Head of research on a student team writing a scientific paper on how data centers affect bee populations, supervised by a professional AI researcher.
 
 ### Projects
